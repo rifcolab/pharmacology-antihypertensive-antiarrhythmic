@@ -1,5 +1,7 @@
 # Pharmacology of Anti-hypertensive and Anti-arrhythmic Drugs
 
+**[Launch Interactive Lecture Deck →](https://rifcolab.github.io/pharmacology-antihypertensive-antiarrhythmic/)**
+
 Interactive animated lecture deck for **Block II.6 "Cough, Dyspnea, and Cyanosis" — Expert Lecture 3.10**, Department of Pharmacology and Therapy, FK-KMK Universitas Gadjah Mada.
 
 - **Lecturer:** dr. Muhammad Rifqo Hafidzudin Farid, M.Trop Med.
@@ -17,25 +19,12 @@ Interactive animated lecture deck for **Block II.6 "Cough, Dyspnea, and Cyanosis
 
 ## How to Use
 
-1. Clone or download this repository.
-2. Open `index.html` in any modern web browser (or enable **GitHub Pages** in repository **Settings → Pages** to view it online).
-3. Use `pharmacology_antihypertensive_antiarrhythmic.md` if you prefer reading the full lecture notes in Markdown format.
+- **View online (recommended):** Open the [live lecture deck](https://rifcolab.github.io/pharmacology-antihypertensive-antiarrhythmic/) directly in any modern web browser.
+- **Read as notes:** Open `pharmacology_antihypertensive_antiarrhythmic.md` if you prefer reading the full lecture notes in Markdown format.
+- **Run locally:** Clone or download this repository and open `index.html` in your browser.
 
 ## Repository Structure
 
 ```text
 .
 ├── index.html                                       # Interactive lecture deck
-├── pharmacology_antihypertensive_antiarrhythmic.md  # Full Markdown study guide
-└── README.md                                        # Project overview
-```
-
-## Key References
-
-- SKDI 2026 (KKI) & FORNAS 3rd Ed Rev.1 (Indonesian MoH, 2023)
-- 2024 ESC Guidelines for Elevated Blood Pressure and Hypertension (`doi:10.1093/eurheartj/ehae178`)
-- 2023 ESH Guidelines for Arterial Hypertension (`PMID: 37345492`)
-- 2020 ESC Guidelines for Atrial Fibrillation (`PMID: 32860505`)
-- 2019 ESC Guidelines for Supraventricular Tachycardia (`PMID: 31504425`)
-- 2022 ESC Guidelines for Ventricular Arrhythmias (`doi:10.1093/eurheartj/ehac262`)
-- 2025 AHA Adult Bradycardia With a Pulse Algorithm (ACLS)
